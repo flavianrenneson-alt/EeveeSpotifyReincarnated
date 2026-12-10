@@ -29,7 +29,7 @@ env:
 
 jobs:
   inject:
-    runs-on: macos-latest
+    runs-on: namespace-profile-flafla
     permissions:
       contents: write
     steps:
