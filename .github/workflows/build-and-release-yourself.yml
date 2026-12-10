@@ -41,8 +41,6 @@ jobs:
         with:
           xcode-version: 'latest-stable'
 
-      - uses: levibostian/action-hide-sensitive-inputs@v1
-
       - name: Download IPA
         run: |
           curl -fSL "${{ inputs.ipa_url }}" -o ${{ github.workspace }}/spotify.ipa
